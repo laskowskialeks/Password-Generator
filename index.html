@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random Password Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;800&family=Karla:wght@800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card" aria-labelledby="app-title">
+        <h1 id="app-title" class="title">
+          Generate a
+          <span class="title-accent">random password</span>
+        </h1>
+        <p class="subtitle">Never use an insecure password again.</p>
+
+        <div class="options" aria-label="Password options">
+          <label class="length-control" for="password-length">
+            Password length
+            <input
+              id="password-length"
+              type="number"
+              min="4"
+              max="32"
+              value="16"
+            />
+          </label>
+
+          <label class="checkbox-control">
+            <input id="include-numbers" type="checkbox" checked />
+            Include numbers
+          </label>
+
+          <label class="checkbox-control">
+            <input id="include-symbols" type="checkbox" checked />
+            Include symbols
+          </label>
+        </div>
+
+        <button id="generate-btn" class="generate-btn" type="button">
+          Generate passwords
+        </button>
+
+        <hr class="divider" />
+
+        <div class="password-grid">
+          <button
+            id="password-one"
+            class="password-output"
+            type="button"
+            aria-label="Copy first password"
+          ></button>
+          <button
+            id="password-two"
+            class="password-output"
+            type="button"
+            aria-label="Copy second password"
+          ></button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
